@@ -53,6 +53,10 @@ class DiGraph():
             for u in preds:
                 self.__succ[u].remove(v)
 
+            succs = self.__succ.pop(v)
+            for u in succs:
+                self.__pred[u].remove(v)
+
             self.__date.pop(v)
         except:
             pass
