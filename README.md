@@ -6,7 +6,7 @@
 
 KQI (Knowledge Quantification Index) is the first metric to quantify knowledge from the perspective of information structurization.
 
-This repository provides a python implementation of KQI, as well as data and code examples on an imcomplete tiny academic datasets.
+This repository provides a python implementation of KQI, as well as data and code examples on a small, incomplete academic dataset.
 
 More details on the design of KQI can be found in the paper: [Quantifying knowledge from the perspective of information structurization](https://doi.org/10.1371/journal.pone.0279314).
 
